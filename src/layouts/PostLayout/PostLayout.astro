@@ -25,7 +25,7 @@ const { frontmatter, headings } = Astro.props
                 {frontmatter.date.longDate}
             </time>
 
-            <h1 class='font-heading text-4xl font-black sm:text-5xl'>{frontmatter.title}</h1>
+            <h1 class='font-heading text-4xl font-bold sm:text-5xl'>{frontmatter.title}</h1>
             <p class='text-lg/relaxed font-medium opacity-80 sm:text-xl/relaxed'>
                 {frontmatter.description}
             </p>
@@ -39,7 +39,7 @@ const { frontmatter, headings } = Astro.props
     />
 
     <section
-        class='prose prose-lg w-[calc(100%-2rem)] max-w-3xl prose-slate md:prose-xl dark:prose-invert prose-headings:font-heading prose-headings:text-slate-950 dark:prose-headings:text-slate-50 prose-h2:text-4xl prose-h2:font-black prose-h3:text-3xl prose-h3:font-extrabold prose-h4:text-2xl prose-h4:font-bold prose-a:rounded-xs prose-a:break-words prose-a:text-emerald-700 dark:prose-a:text-emerald-500 prose-code:break-words prose-table:w-full prose-th:text-xl prose-td:min-w-[25ch] prose-img:rounded-lg prose-img:shadow-lg'
+        class='prose prose-lg w-[calc(100%-2rem)] max-w-3xl prose-slate md:prose-xl dark:prose-invert prose-headings:font-heading prose-headings:text-slate-950 dark:prose-headings:text-slate-50 prose-h2:text-4xl prose-h2:font-bold prose-h3:text-3xl prose-h3:font-semibold prose-h4:text-2xl prose-h4:font-medium prose-a:rounded-xs prose-a:break-words prose-a:text-emerald-700 dark:prose-a:text-emerald-500 prose-code:break-words prose-table:w-full prose-th:text-xl prose-td:min-w-[25ch] prose-img:rounded-lg prose-img:shadow-lg'
     >
         <slot />
     </section>
