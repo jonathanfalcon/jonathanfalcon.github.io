@@ -1,4 +1,4 @@
-import { ImageMetadata } from 'astro'
+import type { ImageMetadata } from 'astro'
 
 export type Seo = {
     title?: string

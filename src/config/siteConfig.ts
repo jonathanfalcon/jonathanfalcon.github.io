@@ -1,4 +1,4 @@
-import { SiteConfig } from '@/types/config/SiteConfig.ts'
+import type { SiteConfig } from '@/types/config/SiteConfig.ts'
 
 const siteLinks: SiteConfig['links'] = [
     {

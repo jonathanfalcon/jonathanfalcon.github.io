@@ -9,7 +9,7 @@ const { headings } = Astro.props
 <ol class={'py-6 rounded-lg bg-slate-800 mx-6 flex flex-col divide-y'}>
     {
         headings.map((heading) => {
-            let styling
+            let styling: string
 
             switch (heading.depth) {
                 case 3:

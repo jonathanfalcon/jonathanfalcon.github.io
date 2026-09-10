@@ -1,5 +1,5 @@
 import { rgbaToThumbHash, thumbHashToRGBA } from 'thumbhash'
-import { HashFunction } from '@/types/utils/hash/hash'
+import type { HashFunction } from '@/types/utils/hash/hash'
 
 /**
  * Gets the RGBA data after encoding and decoding a Thumbhash.

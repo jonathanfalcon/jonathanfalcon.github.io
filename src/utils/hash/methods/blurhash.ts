@@ -1,5 +1,5 @@
 import { decode, encode } from 'blurhash'
-import { HashFunction } from '@/types/utils/hash/hash'
+import type { HashFunction } from '@/types/utils/hash/hash'
 
 /**
  * Gets the RGBA data after encoding and decoding a Blurhash.
@@ -9,8 +9,8 @@ import { HashFunction } from '@/types/utils/hash/hash'
  * @param blurhash - Blurhash options
  */
 export const blurhashRgba: HashFunction<'blurhash'> = ({ data, width, height, blurhash }) => {
-    let componentX
-    let componentY
+    let componentX: number
+    let componentY: number
 
     if (blurhash && 'componentX' in blurhash && 'componentY' in blurhash) {
         componentX = blurhash.componentX

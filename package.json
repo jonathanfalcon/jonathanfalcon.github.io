@@ -10,14 +10,15 @@
     "build": "astro build",
     "preview": "astro build && astro preview",
     "astro": "astro",
-    "format": "prettier -w .",
-    "lint:eslint": "eslint"
+    "format": "bunx --bun @biomejs/biome format .",
+    "lint": "bunx --bun @biomejs/biome lint"
   },
   "dependencies": {
     "@astrojs/mdx": "^5.0.4",
     "@astrojs/partytown": "^2.1.7",
     "@astrojs/react": "^5.0.4",
     "@astrojs/sitemap": "^3.7.2",
+    "@biomejs/biome": "^2.5.13",
     "@headlessui/react": "^2.2.10",
     "@iconify-json/logos": "^1.2.11",
     "@iconify-json/mdi": "^1.2.3",
@@ -51,15 +52,7 @@
     "@eslint/js": "^10.0.1",
     "@tailwindcss/typography": "^0.5.19",
     "@types/eslint__js": "^9.14.0",
-    "@typescript-eslint/eslint-plugin": "^8.59.1",
-    "@typescript-eslint/parser": "^8.59.1",
     "blurhash": "^2.0.5",
-    "eslint": "^10.2.1",
-    "eslint-plugin-astro": "^1.7.0",
-    "eslint-plugin-react": "^7.37.5",
-    "prettier": "^3.8.3",
-    "prettier-plugin-astro": "^0.14.1",
-    "prettier-plugin-tailwindcss": "^0.8.0",
-    "typescript-eslint": "^8.59.1"
+    "eslint-plugin-react": "^7.37.5"
   }
 }

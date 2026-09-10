@@ -1,6 +1,6 @@
-import { z } from 'zod'
-import { WorkSchema } from '@/content.config.ts'
-import { ImageMetadata } from 'astro'
+import type { z } from 'zod'
+import type { WorkSchema } from '@/content.config.ts'
+import type { ImageMetadata } from 'astro'
 
 export type Work = z.infer<typeof WorkSchema> & {
     image?: ImageMetadata

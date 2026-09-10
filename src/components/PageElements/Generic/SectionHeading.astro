@@ -24,7 +24,7 @@ const HeadingTag = headingLevel
 const customHeading = Astro.slots.has('customHeading')
 const customSubheading = Astro.slots.has('customSubheading')
 
-let alignClasses
+let alignClasses: string
 
 switch (textAlign) {
     case 'start':
@@ -54,7 +54,7 @@ switch (textAlign) {
     <p
         class={`max-w-3xl font-medium text-lg md:text-xl lg:text-2xl
         ${darkHeading ? 'text-slate-400' : 'text-slate-700 dark:text-slate-300'}
-        ${tightSubheading && '!leading-tight'}`}
+        ${tightSubheading && 'leading-tight!'}`}
     >
         {customSubheading ? <slot name='customSubheading' /> : subheading}
     </p>

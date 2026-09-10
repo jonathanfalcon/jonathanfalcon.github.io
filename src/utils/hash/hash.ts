@@ -44,10 +44,14 @@ export const getHashDataUrl = async ({
             return
         }
 
-        let hashData
-        let data
-        let width
-        let height
+        let hashData: {
+            data: Uint8ClampedArray | Uint8Array
+            width: number
+            height: number
+        }
+        let data: Uint8ClampedArray | Uint8Array
+        let width: number
+        let height: number
 
         switch (method) {
             case 'thumbhash':

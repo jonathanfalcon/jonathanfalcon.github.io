@@ -1,8 +1,8 @@
 import { visit } from 'unist-util-visit'
 import { selectAll } from 'hast-util-select'
 
-import { RehypePlugin } from '@astrojs/markdown-remark'
-import { Properties, Root, Element } from 'hast'
+import type { RehypePlugin } from '@astrojs/markdown-remark'
+import type { Properties, Root, Element } from 'hast'
 
 type Option = {
     selector: string
@@ -22,7 +22,8 @@ const wrapElement = (tree: Root, { selector, wrapper, attributes }: Option) => {
                 children: [elementToWrap],
             }
 
-            if (parentElement && index) parentElement.children[index] = wrapperElement
+            if (parentElement && index)
+                parentElement.children[index] = wrapperElement
         })
     }
 }

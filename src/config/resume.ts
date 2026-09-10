@@ -1,4 +1,4 @@
-import {
+import type {
     Profile,
     EducationList,
     CertificationList,

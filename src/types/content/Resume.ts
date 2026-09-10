@@ -1,4 +1,4 @@
-import { HTMLAttributes } from 'astro/types'
+import type { HTMLAttributes } from 'astro/types'
 
 export type DateObject = {
     shortDate: string
