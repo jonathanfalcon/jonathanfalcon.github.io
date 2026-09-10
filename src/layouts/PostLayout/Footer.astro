@@ -57,11 +57,12 @@ const shareLinks = [
 ]
 ---
 
-<footer class='flex w-[calc(100%-2rem)] max-w-3xl flex-col'>
-    <div class='ml-auto flex items-center gap-x-1'>
-        <span class='mr-1 font-medium text-slate-700 dark:text-slate-300'>Share:</span>
-        {
-            shareLinks.map(({ url, text, icon }) => (
+<footer class="flex w-[calc(100%-2rem)] max-w-3xl flex-col">
+    <div class="ml-auto flex items-center gap-x-1">
+        <span class="mr-1 font-medium text-slate-700 dark:text-slate-300"
+            >Share:</span
+        >
+        {shareLinks.map(({ url, text, icon }) => (
                 <>
                     <SpecialLink
                         href={url}
@@ -74,11 +75,16 @@ const shareLinks = [
                         <Icon name={icon} class='size-8' aria-hidden='true' />
                     </SpecialLink>
                 </>
-            ))
-        }
+            ))}
     </div>
-    <Button outline size='lg' as='a' href='/work/' class='mt-20 w-fit gap-x-2 font-medium'>
-        <Icon name='ph:arrow-left-bold' class='size-6' />
+    <Button
+        outline
+        size="lg"
+        as="a"
+        href="/work/"
+        class="mt-20 w-fit gap-x-2 font-medium"
+    >
+        <Icon name="ph:arrow-left-bold" class="size-6" />
         More of My Work
     </Button>
 </footer>

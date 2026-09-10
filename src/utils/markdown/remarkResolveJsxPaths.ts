@@ -40,7 +40,9 @@ interface Options {
  *
  * @param options - Options for the plugin. See {@link Options}
  */
-export const remarkResolveJsxPaths: RemarkPlugin = ({ attributeNames }: Options) => {
+export const remarkResolveJsxPaths: RemarkPlugin = ({
+    attributeNames,
+}: Options) => {
     return (tree, { dirname, cwd }) => {
         const relativePath = dirname?.replace(cwd, '')
 
@@ -60,7 +62,10 @@ export const remarkResolveJsxPaths: RemarkPlugin = ({ attributeNames }: Options)
 
                 if (attributeNames) {
                     if (attributeNames.includes(attribute.name)) {
-                        attribute.value = resolvePath(attribute.value, relativePath)
+                        attribute.value = resolvePath(
+                            attribute.value,
+                            relativePath,
+                        )
                     }
                     return
                 }

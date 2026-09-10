@@ -221,7 +221,8 @@ const buttonStyles = cva({
     },
 })
 
-type Props<Tag extends HTMLTag> = Polymorphic<{ as: Tag }> & VariantProps<typeof buttonStyles>
+type Props<Tag extends HTMLTag> = Polymorphic<{ as: Tag }> &
+    VariantProps<typeof buttonStyles>
 
 const {
     as: Tag = 'button',
@@ -234,6 +235,9 @@ const {
 } = Astro.props
 ---
 
-<Tag class={cn(buttonStyles({ color, outline, size, scheme, className }))} {...attributes}>
+<Tag
+    class={cn(buttonStyles({ color, outline, size, scheme, className }))}
+    {...attributes}
+>
     <slot />
 </Tag>

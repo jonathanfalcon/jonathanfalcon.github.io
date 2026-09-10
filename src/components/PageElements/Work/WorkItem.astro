@@ -35,26 +35,24 @@ const HeadingTag = headingLevel
     style={frontmatter.image?.src &&
         `background: center / cover url(${await getHashDataUrl({ src: frontmatter.image.src })});`}
 >
-    {
-        frontmatter.image?.src && (
+    {frontmatter.image?.src && (
             <HashPicture src={frontmatter.image} alt={frontmatter.title} class='rounded-t-2xl' />
-        )
-    }
+        )}
 
-    <article class='flex h-full flex-col gap-y-2 p-5'>
-        <HeadingTag class='font-heading text-2xl font-semibold md:text-3xl'>
-            <a class='after:absolute after:inset-0 focus:outline-none' href={`${id}/`}
+    <article class="flex h-full flex-col gap-y-2 p-5">
+        <HeadingTag class="font-heading text-2xl font-semibold md:text-3xl">
+            <a
+                class="after:absolute after:inset-0 focus:outline-none"
+                href={`${id}/`}
                 >{frontmatter.title}</a
             >
         </HeadingTag>
-        <p class='mb-4 opacity-90 md:text-lg'>{frontmatter.description}</p>
-        {
-            includeDetails && (
+        <p class="mb-4 opacity-90 md:text-lg">{frontmatter.description}</p>
+        {includeDetails && (
                 <span class='mt-auto flex w-fit items-center px-3 py-1.5 text-sm font-medium opacity-70'>
                     <Icon name='ph:buildings-bold' class='mr-2 size-5' />
                     {frontmatter.location}
                 </span>
-            )
-        }
+            )}
     </article>
 </li>

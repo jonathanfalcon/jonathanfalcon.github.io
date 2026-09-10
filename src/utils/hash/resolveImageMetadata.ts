@@ -10,7 +10,10 @@ import { getImage } from '@/utils/getImage'
  * @returns {Promise<ImageMetadata>} A promise that resolves to an `ImageMetadata` object.
  */
 export const resolveImageMetadata = async (
-    rawSrc: string | ImageMetadata | Promise<ImageMetadata | { default: ImageMetadata }>,
+    rawSrc:
+        | string
+        | ImageMetadata
+        | Promise<ImageMetadata | { default: ImageMetadata }>,
 ): Promise<ImageMetadata> => {
     if (typeof rawSrc === 'string') {
         return getImage(rawSrc)

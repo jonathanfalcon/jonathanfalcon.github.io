@@ -6,28 +6,23 @@ type Props = Pick<Work, 'containsCharts' | 'containsCode' | 'containsMath'>
 const { containsCharts, containsCode, containsMath } = Astro.props
 ---
 
-{
-    containsCharts && (
+{containsCharts && (
         <script
             src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js'
             integrity='sha512-ElRFoEQdI5Ht6kZvyzXhYG9NqjtkmlkfYk0wr6wHxU9JEHakS7UJZNeml5ALk+8IKlU6jDgMabC3vkumRokgJA=='
             crossorigin='anonymous'
             referrerpolicy='no-referrer'
         />
-    )
-}
+    )}
 
-{
-    containsCode && (
+{containsCode && (
         <link
             href='https://fonts.googleapis.com/css2?family=Fira+Code:wght@500;600;700&display=swap'
             rel='stylesheet'
         />
-    )
-}
+    )}
 
-{
-    containsMath && (
+{containsMath && (
         <link
             rel='stylesheet'
             href='https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css'
@@ -44,5 +39,4 @@ const { containsCharts, containsCode, containsMath } = Astro.props
                 overflow-y: hidden;
             }
         </style>
-    )
-}
+    )}

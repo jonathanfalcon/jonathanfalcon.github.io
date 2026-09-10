@@ -7,7 +7,11 @@ import type { HashFunction } from '@/types/utils/hash/hash'
  * @param width - Image width
  * @param height - Image height
  */
-export const thumbhashRgba: HashFunction<'thumbhash'> = ({ data, width, height }) => {
+export const thumbhashRgba: HashFunction<'thumbhash'> = ({
+    data,
+    width,
+    height,
+}) => {
     const { rgba, w, h } = thumbHashToRGBA(rgbaToThumbHash(width, height, data))
 
     return {

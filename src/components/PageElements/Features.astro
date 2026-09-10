@@ -18,12 +18,15 @@ type Props = {
 const { title, subtitle, features } = Astro.props
 ---
 
-<Section innerClass='gap-y-10 lg:gap-y-20' outerClass='bg-slate-100 dark:bg-slate-900' id='why-me'>
-    <SectionHeading heading={title} subheading={subtitle} headingLevel='h2' />
+<Section
+    innerClass="gap-y-10 lg:gap-y-20"
+    outerClass="bg-slate-100 dark:bg-slate-900"
+    id="why-me"
+>
+    <SectionHeading heading={title} subheading={subtitle} headingLevel="h2" />
 
-    <dl class='grid items-start gap-x-24 gap-y-14 md:grid-cols-2'>
-        {
-            features.map(({ icon, title, description }) => (
+    <dl class="grid items-start gap-x-24 gap-y-14 md:grid-cols-2">
+        {features.map(({ icon, title, description }) => (
                 <div class='grid max-w-xl place-items-start items-center gap-y-0.5 md:auto-cols-auto md:gap-x-4 md:gap-y-0'>
                     <div
                         class='flex aspect-square size-11 items-center justify-center rounded-full bg-emerald-700 p-2.5 text-slate-50'
@@ -39,7 +42,6 @@ const { title, subtitle, features } = Astro.props
                         {description}
                     </dd>
                 </div>
-            ))
-        }
+            ))}
     </dl>
 </Section>

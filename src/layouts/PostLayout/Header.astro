@@ -19,12 +19,10 @@ const sharedStyle = 'pt-24 md:pt-28 pb-12 px-4 w-full'
 >
     <slot />
 
-    {
-        image && (
+    {image && (
             <div
                 style={`background: center / cover url(${await getHashDataUrl({ src: image })});`}
                 class='absolute inset-0 -z-10 opacity-40 dark:opacity-30'
             />
-        )
-    }
+        )}
 </header>

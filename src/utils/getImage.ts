@@ -10,7 +10,10 @@ import type { ImageMetadata } from 'astro'
 export const getImage = async (imagePath: string): Promise<ImageMetadata> => {
     try {
         if (imagePath.startsWith('@/assets/images')) {
-            imagePath = imagePath.replace('@/assets/images', '/src/assets/images')
+            imagePath = imagePath.replace(
+                '@/assets/images',
+                '/src/assets/images',
+            )
         }
 
         const images = import.meta.glob<{ default: ImageMetadata }>([

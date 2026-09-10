@@ -52,6 +52,7 @@ export type ProcessedImageInclusive = ProcessedImage_Base & {
  * @property width - Image width
  * @property height - Image height
  */
-export type ProcessedImageSpecific<Method extends HashMethods> = ProcessedImage_Base & {
-    data: ProcessedImageDataFormatMap[Method]
-}
+export type ProcessedImageSpecific<Method extends HashMethods> =
+    ProcessedImage_Base & {
+        data: ProcessedImageDataFormatMap[Method]
+    }

@@ -1,5 +1,8 @@
 import type { ProcessImageOptions } from '@/types/utils/hash/hash'
-import type { ProcessedImage, ProcessedImageInclusive } from '@/types/utils/hash/processImage'
+import type {
+    ProcessedImage,
+    ProcessedImageInclusive,
+} from '@/types/utils/hash/processImage'
 import type { RgbaToDataUrlOptions } from '@/types/utils/hash/rgbaToDataUrl'
 
 import path from 'node:path'
@@ -18,11 +21,16 @@ import sharp from 'sharp'
 const resolveAbsolutePath = (pathToResolve: string) => {
     const cwd = process.cwd()
 
-    const baseDirectory = path.resolve(cwd, import.meta.env.PROD ? './dist' : '.')
+    const baseDirectory = path.resolve(
+        cwd,
+        import.meta.env.PROD ? './dist' : '.',
+    )
 
     const relevantPath = import.meta.env.PROD
         ? pathToResolve
-        : pathToResolve.slice(pathToResolve.indexOf(cwd) + cwd.length).split('?')[0]
+        : pathToResolve
+              .slice(pathToResolve.indexOf(cwd) + cwd.length)
+              .split('?')[0]
 
     return path.join(baseDirectory, relevantPath)
 }
@@ -46,7 +54,8 @@ export const processImage = async ({
 
         const baseImage = sharp(absolutePath)
 
-        const { height: baseHeight, width: baseWidth } = await baseImage.metadata()
+        const { height: baseHeight, width: baseWidth } =
+            await baseImage.metadata()
 
         if (!baseHeight || !baseWidth) {
             console.error('Image height or width is undefined')
@@ -54,10 +63,15 @@ export const processImage = async ({
         }
 
         const resizeOptions =
-            baseHeight >= baseWidth ? { height: adjustedDimension } : { width: adjustedDimension }
+            baseHeight >= baseWidth
+                ? { height: adjustedDimension }
+                : { width: adjustedDimension }
 
         const image = sharp(
-            await baseImage.resize(resizeOptions).modulate({ saturation }).toBuffer(),
+            await baseImage
+                .resize(resizeOptions)
+                .modulate({ saturation })
+                .toBuffer(),
         )
 
         const [imageBuffer, { height, width }] = await Promise.all([

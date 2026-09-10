@@ -24,7 +24,10 @@ for (let i = 0; i < data.false_positive_rate.length; i++) {
     let roundedTPR = data.true_positive_rate[i].toFixed(3)
 
     // Check if the rounded pair of values is already in the uniqueDataPoints object
-    if (!(roundedFPR in uniqueDataPoints) || uniqueDataPoints[roundedFPR] !== roundedTPR) {
+    if (
+        !(roundedFPR in uniqueDataPoints) ||
+        uniqueDataPoints[roundedFPR] !== roundedTPR
+    ) {
         let dataPoint = {
             false_positive_rate: roundedFPR,
             true_positive_rate: roundedTPR,
@@ -45,10 +48,11 @@ const varName = title.toLowerCase().replace(/\s+/g, '_')
 <figure>
     <canvas
         id={id}
-        class='aspect-square size-full rounded-lg bg-slate-800 p-6 md:p-8'
-        role='img'
-        aria-label={title}></canvas>
-    <figcaption class='text-right'>{title}</figcaption>
+        class="aspect-square size-full rounded-lg bg-slate-800 p-6 md:p-8"
+        role="img"
+        aria-label={title}
+    ></canvas>
+    <figcaption class="text-right">{title}</figcaption>
 </figure>
 
 <script

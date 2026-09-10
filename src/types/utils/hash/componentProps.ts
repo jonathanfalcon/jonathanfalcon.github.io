@@ -14,7 +14,10 @@ import type { HashOptions } from '@/types/utils/hash/hash'
  * @property alt A description of the image for accessibility purposes.
  */
 export type ImageProps = {
-    src: string | ImageMetadata | Promise<ImageMetadata | { default: ImageMetadata }>
+    src:
+        | string
+        | ImageMetadata
+        | Promise<ImageMetadata | { default: ImageMetadata }>
     hashOptions?: Omit<HashOptions, 'src'>
     format?: ImageOutputFormat
     width?: number

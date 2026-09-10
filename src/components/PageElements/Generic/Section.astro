@@ -39,7 +39,8 @@ type Props = SectionAttributes & {
 } & VariantProps<typeof sectionStyles> &
     VariantProps<typeof innerDivStyles>
 
-const { outerClass, innerClass, fullscreen, maxWidth, ...attributes } = Astro.props
+const { outerClass, innerClass, fullscreen, maxWidth, ...attributes } =
+    Astro.props
 ---
 
 <section

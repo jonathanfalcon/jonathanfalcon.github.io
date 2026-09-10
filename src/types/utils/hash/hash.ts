@@ -1,4 +1,8 @@
-import type { HashMethods, ProcessedImageSpecific, ProcessedImageInclusive } from './processImage'
+import type {
+    HashMethods,
+    ProcessedImageSpecific,
+    ProcessedImageInclusive,
+} from './processImage'
 import type { RgbaToDataUrlOptions } from './rgbaToDataUrl'
 
 /**
@@ -28,7 +32,9 @@ export type ProcessImageOptions = {
  * @property format - Sharp output format
  * @property outputOptions - Sharp output options
  */
-export type HashOptions = Partial<ProcessImageOptions & RgbaToDataUrlOptions> & {
+export type HashOptions = Partial<
+    ProcessImageOptions & RgbaToDataUrlOptions
+> & {
     src: string
     method?: HashMethods
     methodOptions?: SpecificHashOptionsMap

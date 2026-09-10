@@ -6,12 +6,13 @@ import { siteConfig } from '@/config/siteConfig'
     is:inline
     async
     src={`https://www.googletagmanager.com/gtag/js?id=${siteConfig.googleAnalyticsId}`}
-    type='text/partytown'></script>
+    type="text/partytown"
+></script>
 
 <script
     is:inline
     define:vars={{ googleAnalyticsId: siteConfig.googleAnalyticsId }}
-    type='text/partytown'
+    type="text/partytown"
 >
     window.dataLayer = window.dataLayer || []
     function gtag() {

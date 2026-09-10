@@ -8,7 +8,12 @@ import type { HashFunction } from '@/types/utils/hash/hash'
  * @param height - Image height
  * @param blurhash - Blurhash options
  */
-export const blurhashRgba: HashFunction<'blurhash'> = ({ data, width, height, blurhash }) => {
+export const blurhashRgba: HashFunction<'blurhash'> = ({
+    data,
+    width,
+    height,
+    blurhash,
+}) => {
     let componentX: number
     let componentY: number
 
@@ -21,7 +26,11 @@ export const blurhashRgba: HashFunction<'blurhash'> = ({ data, width, height, bl
     }
 
     return {
-        data: decode(encode(data, width, height, componentX, componentY), width, height),
+        data: decode(
+            encode(data, width, height, componentX, componentY),
+            width,
+            height,
+        ),
         width,
         height,
     }

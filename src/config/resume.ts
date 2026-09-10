@@ -124,12 +124,18 @@ export const skillList: SkillList = [
             },
             {
                 skill: 'CSS',
-                icon: [{ name: 'logos:css-3' }, { name: 'logos:tailwindcss-icon' }],
+                icon: [
+                    { name: 'logos:css-3' },
+                    { name: 'logos:tailwindcss-icon' },
+                ],
                 proficiency: 80,
             },
             {
                 skill: 'JavaScript & TypeScript',
-                icon: [{ name: 'logos:javascript' }, { name: 'logos:typescript-icon' }],
+                icon: [
+                    { name: 'logos:javascript' },
+                    { name: 'logos:typescript-icon' },
+                ],
                 proficiency: 60,
             },
         ],
@@ -137,8 +143,16 @@ export const skillList: SkillList = [
     {
         category: 'Software',
         skills: [
-            { skill: 'Tableau', icon: [{ name: 'logos:tableau' }], proficiency: 60 },
-            { skill: 'Qualtrics', icon: [{ name: 'simple-icons:qualtrics' }], proficiency: 70 },
+            {
+                skill: 'Tableau',
+                icon: [{ name: 'logos:tableau' }],
+                proficiency: 60,
+            },
+            {
+                skill: 'Qualtrics',
+                icon: [{ name: 'simple-icons:qualtrics' }],
+                proficiency: 70,
+            },
             {
                 skill: 'Microsoft Office Suite',
                 icon: [

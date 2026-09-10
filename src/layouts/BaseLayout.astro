@@ -30,7 +30,7 @@ const {
 const isDev = import.meta.env.DEV
 ---
 
-<html lang='en' class='motion-safe:scroll-smooth'>
+<html lang="en" class="motion-safe:scroll-smooth">
     <Head seo={seo} />
     <body
         class={cn(
@@ -40,8 +40,7 @@ const isDev = import.meta.env.DEV
     >
         <Header darkHeader={darkHeader} />
         {isDev && <BreakpointOverlay />}
-        {
-            mainWrapper ? (
+        {mainWrapper ? (
                 <main
                     class={cn(
                         firstItemPadding && '[&>:first-child]:pt-24 [&>:first-child]:md:pt-28',
@@ -51,8 +50,7 @@ const isDev = import.meta.env.DEV
                 </main>
             ) : (
                 <slot />
-            )
-        }
+            )}
         <Footer />
     </body>
 </html>

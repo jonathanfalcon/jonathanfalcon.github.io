@@ -25,4 +25,10 @@ const base64DataUrl = await getHashDataUrl({
 const style = `background: center / cover url(${base64DataUrl});`
 ---
 
-<Image src={image} widths={widths} decoding={decoding} style={style} {...props} />
+<Image
+    src={image}
+    widths={widths}
+    decoding={decoding}
+    style={style}
+    {...props}
+/>
